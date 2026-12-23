@@ -4,11 +4,13 @@
 
 #### Объекты представленные на этой странице - УЖЕ стоят на содержании, по мимо них есть список объектов в данный момент изучающихся, ОУС для которых в данный момент разрабатываются, ознакомится с ним можно здесь - `[УДАЛЕНО]`
 
-{% hint style="success" icon="cube" %}
-Объекты класса "Безопасный"
-{% endhint %}
+<div class="gitbook-hint gitbook-hint-success" markdown="block">
 
-<details>
+Объекты класса "Безопасный"
+
+</div>
+
+<details markdown="block">
 
 <summary>SCP-004-SP - "Устройство Уиджи"</summary>
 
@@ -17,7 +19,7 @@
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>SCP-101-SP - "Идеальный мимикреатор"</summary>
 
@@ -26,7 +28,7 @@
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>SCP-476-SP - "Именной перстень рода Гриффинов"</summary>
 
@@ -35,11 +37,13 @@
 
 </details>
 
-{% hint style="warning" %}
-Объекты класса "Евклид"
-{% endhint %}
+<div class="gitbook-hint gitbook-hint-warning" markdown="block">
 
-<details>
+Объекты класса "Евклид"
+
+</div>
+
+<details markdown="block">
 
 <summary>SCP-106-SP - "Межпространственная подблебная область"</summary>
 
@@ -56,7 +60,7 @@ SCP-106-SP-3 по просьбе его самого следует обозна
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>SCP-218-SP - "Наблюдатель"</summary>
 
@@ -64,7 +68,7 @@ SCP-106-SP-3 по просьбе его самого следует обозна
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>SCP-718-SP - "Тень короля"</summary>
 
@@ -73,11 +77,13 @@ SCP-106-SP-3 по просьбе его самого следует обозна
 
 </details>
 
-{% hint style="danger" %}
-Объекты класса "Кетер"
-{% endhint %}
+<div class="gitbook-hint gitbook-hint-danger" markdown="block">
 
-<details>
+Объекты класса "Кетер"
+
+</div>
+
+<details markdown="block">
 
 <summary>SCP-295-SP - "Соглядатай"</summary>
 
@@ -86,7 +92,7 @@ SCP-106-SP-3 по просьбе его самого следует обозна
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>SCP-107-SP - "Бетонная беда"</summary>
 

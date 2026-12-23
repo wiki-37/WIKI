@@ -2,9 +2,11 @@
 
 # Специальные Роли
 
-{% hint style="warning" %}
+<div class="gitbook-hint gitbook-hint-warning" markdown="block">
+
 *Раздел в разработке...*
-{% endhint %}
+
+</div>
 
 Данный раздел описывает особые роли - должности, которые задействуются нечасто, но играют важную роль в поддержании работы комплекса. В отличие от стандартных ролей, специальные роли обычно предполагают уникальный набор прав, обязанностей и ограничений, требуют более глубокого понимания устройства РП на сервере, а также предполагают более высокую ответственность при отыгрыше.
 
@@ -12,7 +14,7 @@
 
 Одобрением персонажа со специальной ролью, как правило занимается лично глава проекта.
 
-<details>
+<details markdown="block">
 
 <summary>Директор Зоны</summary>
 
@@ -47,7 +49,7 @@
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Сотрудник АПАИБ</summary>
 
@@ -80,7 +82,7 @@
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Инспектор Комитета по Этике</summary>
 
@@ -111,25 +113,25 @@
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Судья СВТ</summary>
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Генеральный Следователь-Прокурор ОВБ</summary>
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Следователь-Прокурор ОВБ</summary>
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Агент ОВБ</summary>
 

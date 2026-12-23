@@ -249,6 +249,29 @@ hr {
   border: 2px dashed var(--primary-color);
 }
 
+.gitbook-hint {
+  margin: 20px 0;
+  padding: 10px;
+  background-color: var(--addendum-color);
+  border-left: 5px solid var(--primary-color);
+}
+
+.gitbook-hint p {
+  margin: 0;
+}
+
+.gitbook-hint-warning {
+  border-left-color: #9a6b00;
+}
+
+.gitbook-hint-success {
+  border-left-color: #287d3c;
+}
+
+.gitbook-hint-danger {
+  border-left-color: #a51f1f;
+}
+
 .addendum:has(+ h2, + .addendum, + .warning) {
   margin-bottom: 40px;
 }

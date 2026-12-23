@@ -2,6 +2,8 @@
 
 # Роли Научной Службы
 
-{% hint style="warning" %}
+<div class="gitbook-hint gitbook-hint-warning" markdown="block">
+
 *Раздел в разработке...*
-{% endhint %}
+
+</div>

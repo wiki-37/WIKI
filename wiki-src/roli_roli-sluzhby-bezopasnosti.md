@@ -6,7 +6,7 @@
 
 #### I. 1 уровень допуска
 
-<details>
+<details markdown="block">
 
 <summary>Кадет</summary>
 
@@ -15,7 +15,7 @@
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Рядовой</summary>
 
@@ -31,7 +31,7 @@
 
 II. 2 уровень допуска
 
-<details>
+<details markdown="block">
 
 <summary>Ефрейтор</summary>
 
@@ -41,7 +41,7 @@ II. 2 уровень допуска
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Сержант</summary>
 
@@ -54,7 +54,7 @@ II. 2 уровень допуска
 
 #### III. 3 уровень допуска
 
-<details>
+<details markdown="block">
 
 <summary>Лейтенант</summary>
 
@@ -68,7 +68,7 @@ II. 2 уровень допуска
 
 #### IV. 4 уровень допуска
 
-<details>
+<details markdown="block">
 
 <summary>ЗГСБ (Заместитель главы службы безопасности)</summary>
 
@@ -78,7 +78,7 @@ II. 2 уровень допуска
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>ГСБ (Глава службы безопасности) (4 расширенный ур. допуска)</summary>
 
@@ -94,7 +94,7 @@ II. 2 уровень допуска
 
 #### V. Специальные подразделения
 
-<details>
+<details markdown="block">
 
 <summary>Отряд ГБР (Группа Быстрого Реагирования) (- ур. допуска)</summary>
 
@@ -105,7 +105,7 @@ II. 2 уровень допуска
 
 </details>
 
-<details>
+<details markdown="block">
 
 <summary>Смотритель (3 ур. допуска)</summary>
 
