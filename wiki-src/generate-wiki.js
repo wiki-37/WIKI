@@ -397,7 +397,7 @@ function page(title, currentFile, breadcrumbs, content) {
         </div>
     </main>
     <footer class="site-footer">
-        <span>SCP Site-37 · внутренняя вики сообщества</span>
+        <span>RolePlay проект</span>
         <a href="index.html">На главную</a>
     </footer>
     <script id="searchIndex" type="application/json">${searchIndex}</script>
